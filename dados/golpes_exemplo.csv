@@ -1,0 +1,16 @@
+data,tipo,canal,isca,valor,link
+2026-11-02,falso suporte,ligação,conta bloqueada,1200.00,https://exemplo.com/golpe-01
+2026-11-05,falso suporte,WhatsApp,conta bloqueada,850.00,https://exemplo.com/golpe-02
+2026-11-08,falso suporte,WhatsApp,atualização cadastral,2500.00,https://exemplo.com/golpe-03
+2026-11-10,falso boleto,e-mail,boleto com desconto,450.00,https://exemplo.com/golpe-04
+2026-11-12,falso boleto,WhatsApp,boleto com desconto,780.00,https://exemplo.com/golpe-05
+2026-11-15,falso boleto,e-mail,fatura vencida,320.00,https://exemplo.com/golpe-06
+2026-11-18,phishing por SMS,SMS,link de atualização cadastral,950.00,https://exemplo.com/golpe-07
+2026-11-20,phishing por SMS,SMS,prêmio / sorteio,600.00,https://exemplo.com/golpe-08
+2026-11-22,phishing por SMS,SMS,fatura vencida,410.00,https://exemplo.com/golpe-09
+2026-11-25,phishing por e-mail,e-mail,link de atualização cadastral,1800.00,https://exemplo.com/golpe-10
+2026-11-27,phishing por e-mail,e-mail,conta bloqueada,2200.00,https://exemplo.com/golpe-11
+2026-11-30,falso parente,WhatsApp,parente pedindo dinheiro urgente,1500.00,https://exemplo.com/golpe-12
+2026-12-02,falso parente,WhatsApp,parente pedindo dinheiro urgente,900.00,https://exemplo.com/golpe-13
+2026-12-04,falso emprego,WhatsApp,vaga com salário alto,300.00,https://exemplo.com/golpe-14
+2026-12-06,QR Code trocado,ligação,QR Code trocado no caixa,700.00,https://exemplo.com/golpe-15
